@@ -2,7 +2,7 @@
 
 > Control music playback and volume using hand gestures detected by two HC-SR04 ultrasonic sensors — no touch required.
 
-**Author:** Nitish Matta (24UEC217)  
+**Author:** Sahadra Rana (24UEC084)  
 **Institution:** LNMIIT, Jaipur
 
 ---
